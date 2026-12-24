@@ -1,0 +1,12 @@
+{
+ "N_start": 1000000,
+ "N_end": 10000000000,
+ "K_max": 40,
+ "rare_k_min": 14,
+ "rare_hits_total": 47,
+ "stats_file_sha256": "8528aa4b3dc116813241c59db965da5368be9fcd0db757994f7ea6e0238bb5c9",
+ "hits_file_sha256": "71561b867682d46e0943badc5f875dfa5fd1b1b32f149d6d24baf9507e13e4e8",
+ "seconds_a": 97.1,
+ "seconds_b": 224.85,
+ "agree_byte_for_byte": true
+}

@@ -1,0 +1,13 @@
+{
+  "exit_code": 0,
+  "mem_limit": "2G",
+  "script": "verify.py",
+  "script_sha256": "fb05b9b6c61177f8ca03590569ea49d804b3468e51db8578f26265698c02c10d",
+  "status": "pass",
+  "stdout_bytes": 274,
+  "stdout_sha256": "ff5e925bff173ab2d68071ba26808114e6e0f4d79f183bdd58f36fef7ee3b57c",
+  "stdout_tail": "Erdos #890 census verification report\nbaseline: 90/90 per-decade rows of December 2026 census reproduced\nwitnesses directly re-factored and verified: 388 decade witnesses, 47 rare hits (k >= 14)\nthird pure-Python implementation on [1000000, 1050000): 0 rare hits agree\nPASS\n",
+  "stdout_truncated": false,
+  "timeout_seconds": 10.0,
+  "wall_seconds": 0.32
+}
